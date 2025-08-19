@@ -1,0 +1,6 @@
+
+> upi-tg-bot@1.0.0 start
+> node src/index.js
+
+TELEGRAM_BOT_TOKEN not provided, bot disabled
+HTTP server listening on port 3000
